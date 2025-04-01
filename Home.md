@@ -2,12 +2,6 @@
 
 Lane2Lane is a Python library for creating flexible, chainable, and prioritized processing pipelines. It allows you to define sequential processing steps (lanes) that can be executed in a specific order with dependency relationships.
 
-## Navigation
-
-- [Lanes](Lanes.md) - Core concepts and implementation details
-- [Examples](Examples.md) - Practical examples of using Lane2Lane
-- [Advanced](Advanced.md) - Advanced features and customization options
-
 ## Installation
 
 ```bash
