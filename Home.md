@@ -5,7 +5,9 @@ Lane2Lane is a Python library for creating flexible, chainable, and prioritized 
 ## Installation
 
 ```bash
-# Install directly from GitHub
+pip install lane2lane
+
+# Or install directly from GitHub
 pip install git+https://github.com/Talisik/lane2lane.git
 ```
 
